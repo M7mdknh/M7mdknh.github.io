@@ -445,6 +445,7 @@ details > div { padding: 0 0 1.5rem; display: grid; gap: 0.75rem; }
 @media (min-width: 701px) and (max-width: 1000px) {
   .portrait { width: 53%; }
 }
+@media (min-width: 701px) and (max-width: 1199px) { .actions { max-width: 42vw; } }
 @media (max-width: 370px) { .top { gap: 0.25rem; } .top a { font-size: 0.8125rem; } }
 
 /* The headword slides into line as its entry arrives */
