@@ -95,15 +95,21 @@ h1 [lang] { display: block; font-weight: 400; font-size: 0.62em; line-height: 1.
 .btn:active, button:active { transform: scale(0.97); }
 @media (hover: hover) { .btn:hover { background: #362e20; } .btn.quiet:hover { background: rgb(23 20 15 / 0.1); } }
 
-/* Thumb index, like the cut tabs on the edge of a printed dictionary */
-.tabs { position: fixed; right: 0; top: 50%; translate: 0 -50%; z-index: 10; display: none; flex-direction: column; align-items: flex-end; }
-.tabs a { display: flex; align-items: center; height: 44px; width: 46px; padding-left: 10px; background: var(--c); color: var(--i); border-radius: 8px 0 0 8px; text-decoration: none; font: 600 1.125rem/1 var(--display); overflow: hidden; box-shadow: 0 0 0 1px rgb(0 0 0 / 0.14); transition: width 220ms var(--ease); }
-.tabs span { flex: 0 0 34px; }
-.tabs b { font-size: 0.9375rem; font-weight: 500; opacity: 0; transition: opacity 160ms ease; }
-.tabs a[aria-current] { width: 60px; }
-.tabs a:focus-visible { width: 150px; outline-offset: -4px; }
-.tabs a:focus-visible b { opacity: 1; }
-@media (hover: hover) { .tabs a:hover { width: 150px; } .tabs a:hover b { opacity: 1; } }
+/* Thumb index, like the cut tabs on the edge of a printed dictionary.
+   Plain colour at rest; pointing at the edge slides every tab open to show its name. */
+.tabs { position: fixed; right: 0; top: 50%; translate: 0 -50%; z-index: 10; display: none; flex-direction: column; align-items: flex-end; padding-left: 14px; }
+.tabs a { display: flex; align-items: center; height: 40px; width: 16px; background: var(--c); color: var(--i); border-radius: 6px 0 0 6px; text-decoration: none; overflow: hidden; box-shadow: 0 0 0 1px rgb(0 0 0 / 0.2), inset 0 0 0 1px rgb(255 255 255 / 0.35); transition: width 220ms var(--ease); }
+.tabs b { padding-left: 14px; font: 600 0.9375rem/1 var(--display); white-space: nowrap; opacity: 0; transition: opacity 160ms ease; }
+.tabs a[aria-current] { width: 30px; }
+.tabs:focus-within:has(:focus-visible) a { width: 156px; }
+.tabs:focus-within:has(:focus-visible) b { opacity: 1; }
+.tabs a:focus-visible { outline-offset: -5px; }
+@media (hover: hover) {
+  .tabs:hover a { width: 156px; }
+  .tabs:hover a[aria-current] { width: 170px; }
+  .tabs:hover b { opacity: 1; }
+  .tabs a:hover b { text-decoration: underline; text-underline-offset: 0.25em; }
+}
 .tabs.away { opacity: 0; visibility: hidden; }
 @media (min-width: 1100px) { .tabs { display: flex; transition: opacity 200ms ease, visibility 200ms; } }
 
