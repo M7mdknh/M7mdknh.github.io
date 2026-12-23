@@ -1,0 +1,337 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Muhammad Alhosainy, AI Engineer in Riyadh</title>
+<meta name="description" content="Muhammad Alhosainy builds AI products in Arabic and English: a live valet service on WhatsApp, a tourism companion that speaks Najdi and Hijazi, and a public dictionary of Saudi dialects.">
+<meta property="og:title" content="Muhammad Alhosainy, AI Engineer">
+<meta property="og:description" content="AI products in Arabic and English, from the model to the screen people tap.">
+<meta property="og:type" content="profile">
+<meta property="og:url" content="https://m7mdknh.github.io/">
+<meta property="og:image" content="https://m7mdknh.github.io/assets/img/preview.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Muhammad Alhosainy, AI engineer, in a graduation bisht">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://m7mdknh.github.io/">
+<meta name="theme-color" content="#c4c6c6">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/alexandria-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/alexandria-arabic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<nav class="tabs" aria-label="Main projects">
+  <a href="#sallimhom" style="--c:#2d2142;--i:#e4c68a" aria-label="Sallimhom"><span lang="ar" aria-hidden="true">س</span><b aria-hidden="true">Sallimhom</b></a>
+  <a href="#battriq" style="--c:#0d3f34;--i:#ffb45e" aria-label="Battriq"><span lang="ar" aria-hidden="true">ب</span><b aria-hidden="true">Battriq</b></a>
+  <a href="#lahajat" style="--c:#cfe0d3;--i:#0b4a37" aria-label="Lahajat"><span lang="ar" aria-hidden="true">ل</span><b aria-hidden="true">Lahajat</b></a>
+  <a href="#dhaman" style="--c:#fff;--i:#00734f" aria-label="Dhaman"><span lang="ar" aria-hidden="true">ض</span><b aria-hidden="true">Dhaman</b></a>
+  <a href="#sentinel" style="--c:#14171d;--i:#8cc0ff" aria-label="Sentinel"><span aria-hidden="true">S</span><b aria-hidden="true">Sentinel</b></a>
+</nav>
+
+<header class="hero">
+  <nav class="top" aria-label="Page sections">
+    <a class="home" href="#main">M. Alhosainy</a>
+    <a href="#sallimhom">Projects</a>
+    <a href="#experience">Experience</a>
+    <a href="#awards">Awards</a>
+    <a href="#skills">Skills</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <picture class="portrait">
+    <source media="(max-width: 700px)" srcset="assets/img/portrait-640.webp">
+    <img src="assets/img/portrait.webp" width="1024" height="1536" fetchpriority="high" alt="Muhammad Alhosainy in a black and gold graduation bisht">
+  </picture>
+  <div class="hero-text" id="main" tabindex="-1">
+    <h1>Muhammad Alhosainy <span lang="ar" dir="rtl">محمد الحسيني</span></h1>
+    <p class="gram"><i>noun</i>, AI engineer. Lives in Riyadh.</p>
+    <ol class="senses">
+      <li>Builds AI products in Arabic and English, from the model to the screen people tap.</li>
+      <li>Software engineering graduate of KFUPM. Several of the projects below are live, so you can try them yourself.</li>
+    </ol>
+    <p class="open">Open to work in AI and software engineering.</p>
+    <p class="actions">
+      <a class="btn" href="mailto:M7md.knh@gmail.com">Email me</a>
+      <a class="btn quiet" href="#sallimhom">See the projects</a>
+    </p>
+  </div>
+</header>
+
+<main>
+
+<section class="entry sallimhom" id="sallimhom" aria-labelledby="h-sallimhom">
+  <div class="wrap">
+    <div class="copy">
+      <h2 id="h-sallimhom"><span class="word" lang="ar" dir="rtl">سلّمهم</span><span class="latin">Sallimhom</span></h2>
+      <p class="gram"><i>verb, imperative.</i> Hand them over.</p>
+      <p class="lead">A live valet parking service in Medina. Guests hand over their car, get a ticket on WhatsApp, and ask for the car back from their seat.</p>
+      <p>There is nothing for a guest to install. Valets, supervisors and the owner work from one web app, in Arabic or English, and see each car from the moment it arrives until the keys go back.</p>
+      <h3>How it’s built</h3>
+      <p>Django 6 and PostgreSQL behind a React and TypeScript app, connected to the WhatsApp Business API. Every incoming message is checked for a valid signature. Outgoing ones wait in a queue and are retried automatically, so a dropped connection does not lose a guest’s request. More than 900 automated tests cover it, and 35 written decision records explain why it works the way it does. I built it with Claude Code.</p>
+      <dl class="facts">
+        <div><dt>When</dt><dd>November 2026 to now</dd></div>
+        <div><dt>Runs on</dt><dd>Vercel, Neon, Cloudflare</dd></div>
+        <div><dt>Status</dt><dd>Live</dd></div>
+      </dl>
+      <p class="links"><a href="https://www.sallimhom.app">Visit sallimhom.app</a> <a href="https://github.com/M7mdknh/Sallimha">Read the code</a></p>
+    </div>
+    <figure class="phone">
+      <div class="screen">
+        <video id="demo" width="480" height="1040" muted loop playsinline preload="none" poster="assets/img/sallimhom-poster.webp" aria-label="Product video: a guest receives a ticket on WhatsApp, requests the car, and a valet brings it"><source src="assets/sallimhom.mp4" type="video/mp4"></video>
+      </div>
+      <figcaption><button type="button" id="play" hidden><svg viewBox="0 0 16 16" aria-hidden="true"><path class="i-play" d="M4 2.5v11l9-5.5z"/><path class="i-pause" d="M3.5 2.5h3v11h-3zm6 0h3v11h-3z"/></svg><span>Play video</span></button> <span>The product video, with a sample ticket.</span></figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="entry battriq" id="battriq" aria-labelledby="h-battriq">
+  <div class="wrap">
+    <h2 id="h-battriq"><span class="word" lang="ar" dir="rtl">بطريق</span><span class="latin">Battriq</span></h2>
+    <div class="readings">
+      <p><img src="assets/img/battriq-penguin.webp" width="700" height="700" loading="lazy" alt="Battriq’s mascot, a penguin holding a map"><span><span lang="ar" dir="rtl">بطريق</span> <span>One word: <strong>penguin.</strong></span></span></p>
+      <p><span><span lang="ar" dir="rtl">بـ طريق</span> <span>Two: <strong>on a road.</strong></span></span></p>
+    </div>
+    <img class="robot" src="assets/img/battriq-robot.webp" width="640" height="854" loading="lazy" alt="Render of the Battriq robot: a white penguin-shaped body wearing a red and white shemagh">
+    <div class="copy">
+      <p class="lead">A travel companion for Saudi Arabia. Ask it about a place in Najdi or Hijazi Arabic, or show it a photo, and it answers with its sources.</p>
+      <p>It comes in three forms: a website, a phone app that still works offline, and a robot with a face. We built it with Tuwaiq Academy and GEOSA.</p>
+      <h3>How it’s built</h3>
+      <p>An agent decides what to look up, then searches by meaning and by keyword and merges the two rankings. When a question connects several places it also follows a graph of how they relate. All of that lives in PostgreSQL with pgvector and PostGIS, behind a FastAPI service with 89 API paths.</p>
+      <p><strong>My part:</strong> the search pipeline described above and the Najdi and Hijazi conversations, plus work on the web app, the streaming chat, the robot’s face, the Flutter app and the voice connection.</p>
+      <dl class="facts">
+        <div><dt>When</dt><dd>July to November 2026</dd></div>
+        <div><dt>Team</dt><dd>Fahad Alqahtani, Naif Alenazi, Omar Baflah and me</dd></div>
+        <div><dt>Thanks to</dt><dd>Saud Alshareef and our instructor, Hany Elshafey</dd></div>
+        <div><dt>Code</dt><dd>Private</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<section class="entry lahajat" id="lahajat" aria-labelledby="h-lahajat">
+  <div class="wrap">
+    <div class="copy">
+      <h2 id="h-lahajat"><span class="word" lang="ar" dir="rtl">لهجات</span><span class="latin">Lahajat</span></h2>
+      <p class="gram"><i>noun, plural.</i> Dialects.</p>
+      <p class="lead">A public dictionary of Saudi dialects, written by the people who speak them.</p>
+    </div>
+    <div class="switcher">
+      <p class="ask" id="ask">Pick a word and see what people say across the Kingdom.</p>
+      <div class="concepts" role="group" aria-labelledby="ask" id="concepts"></div>
+      <div class="map" id="map" aria-live="polite">
+        <div class="n"><span>North</span><b lang="ar" dir="rtl">سطل</b></div>
+        <div class="h"><span>Hijaz</span><b lang="ar" dir="rtl">جركل<br>جك<br>سطل</b></div>
+        <div class="j"><span>Najd</span><b lang="ar" dir="rtl">سطل</b></div>
+        <div class="e"><span>East</span><b class="none">Not in this sample</b></div>
+        <div class="s"><span>South</span><b lang="ar" dir="rtl">صحفة</b></div>
+      </div>
+      <p class="note">Real approved entries from the dictionary, placed roughly where each dialect is spoken.</p>
+    </div>
+    <div class="cols">
+      <div>
+        <p>Visitors pick from 300 everyday meanings and type the word their family uses. Every word is reviewed before it is published, and a leaderboard ranks the five dialect groups. By 23 December 2026 people had sent 1,353 words and 1,108 were approved. The launch post was seen more than 77,000 times on LinkedIn.</p>
+        <p class="links"><a href="https://saudi-dialects.vercel.app">Add a word from your dialect</a> <a href="https://github.com/M7mdknh/Saudi-Dialects_Database">Read the code</a></p>
+      </div>
+      <div>
+        <h3>How it’s built</h3>
+        <p>Next.js and Supabase, with every submission validated and the main flows tested in a real browser. It has a bigger sibling, the <a href="#index">Arabic Dialect Data Platform</a>, which prepares dialect text for training language models.</p>
+        <p>Built and launched in August 2026, on my own.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="entry dhaman" id="dhaman" aria-labelledby="h-dhaman">
+  <div class="wrap">
+    <h2 id="h-dhaman"><span class="word" lang="ar" dir="rtl">ضمان</span><span class="latin">Dhaman</span></h2>
+    <div class="copy">
+      <p class="gram"><i>noun.</i> A guarantee.</p>
+      <p class="lead">Before a contractor starts a big project, a bank often has to promise to pay if they fail. Dhaman helps the bank decide whether to make that promise.</p>
+      <p>It reads the company’s financial statements, works out how healthy the business is, and prepares the file a risk officer needs.</p>
+    </div>
+    <figure><img src="assets/img/dhaman.webp" width="792" height="468" loading="lazy" alt="Dhaman’s assessment screen: eligible for issuance, company rating AAA, underwriting capacity 95, financial health 94, risk level 6"><figcaption>The assessment screen, with sample data.</figcaption></figure>
+    <table>
+      <caption>Who does what</caption>
+      <tbody>
+        <tr><th scope="row">The code</th><td>Calculates 19 financial ratios and checks 13 risk rules. The same inputs always give the same results.</td></tr>
+        <tr><th scope="row">The AI</th><td>Reads difficult PDFs and drafts the memo. It never calculates a figure.</td></tr>
+        <tr><th scope="row">The officer</th><td>Makes the decision.</td></tr>
+      </tbody>
+    </table>
+    <div class="cols">
+      <p>I designed the dashboard the bank’s relationship managers use and helped put the platform online. Built for a hackathon in July and August 2026 with Next.js 15, TypeScript, Prisma and Vitest. It grew out of an earlier team version called Wakeel, made with Hassan Alhulays, and Nawaf Alharthi contributed too.</p>
+      <p class="links"><a href="https://dhaman-ai.vercel.app">Open Dhaman</a> <a href="https://github.com/M7mdknh/Dhaman.AI">Read the code</a></p>
+    </div>
+  </div>
+</section>
+
+<section class="entry sentinel" id="sentinel" aria-labelledby="h-sentinel">
+  <figure><img src="assets/img/sentinel.webp" width="1392" height="526" loading="lazy" alt="Sentinel’s dashboard: overall risk high, a CO2 history and forecast chart, and a camera view marking a worker’s vest"></figure>
+  <div class="wrap">
+    <div>
+      <h2 id="h-sentinel"><span class="word">Sentinel</span></h2>
+      <p class="gram"><i>noun.</i> A guard who keeps watch.</p>
+      <p class="lead">Factory Safety Sentinel warns people before the air turns dangerous, and notices when someone walks into the wrong area without a helmet or vest.</p>
+      <p>It forecasts carbon dioxide levels up to an hour ahead, and puts gas and camera alerts in one list. A 3D simulator lets you rehearse an incident safely.</p>
+      <p class="links"><a href="https://github.com/M7mdknh/smart-detector">Read the code</a></p>
+    </div>
+    <div>
+      <h3>How it’s built</h3>
+      <p>YOLO11n and ByteTrack find and follow people on camera. XGBoost predicts when gas will cross a limit, scoring 0.965 PR-AUC. For the forecast itself, a small neural network (a GRU) corrects a physics model:</p>
+      <dl class="bars">
+        <div><dt>Physics alone</dt><dd><span style="--w:100%"></span>57.19 ppm average error</dd></div>
+        <div><dt>With the GRU</dt><dd><span style="--w:83.2%"></span>47.59 ppm, 16.8% lower</dd></div>
+      </dl>
+      <p>The service runs on FastAPI with 173 backend tests, and the interface uses React and Three.js. August 2026. It is a prototype and is not certified for real industrial safety.</p>
+    </div>
+  </div>
+</section>
+
+<section class="index" id="index" aria-labelledby="h-index">
+  <div class="wrap">
+    <h2 id="h-index">More projects</h2>
+    <p class="intro">Open any entry for the details.</p>
+    <div class="rows">
+
+      <details><summary><b>Arabic Dialect Data Platform</b><span>Turns raw dialect text into clean, reviewed training data.</span><time>2026</time></summary>
+        <div><p>You import a collection of dialect text. The platform finds entries that mean the same thing, uses AI to add missing details, sends them to a person for review, and exports numbered versions so a dataset can always be traced.</p><p>Next.js 15, Prisma, PostgreSQL with pgvector, Redis and BullMQ, S3 storage, Docker.</p><p class="links"><a href="https://github.com/M7mdknh/Dara_Organizer">Read the code</a></p></div></details>
+
+      <details><summary><b>Smart Air Quality Monitoring System</b><span>Senior project at KFUPM: sensors that report air quality live.</span><time>2025–26</time></summary>
+        <div><p>I led a team drawn from six disciplines, from November 2025 to May 2026. The devices measure the air in real time and send readings to a dashboard for analysis. I coordinated the hardware, sensors and software so they worked as one system.</p></div></details>
+
+      <details><summary><b>Riyadh Air Quality Intelligence Platform</b><span>Predicts whether the next hour’s air in Riyadh will be unhealthy.</span><time>2026</time></summary>
+        <div><p>A team project at Tuwaiq Academy. It learns from 2,176 hourly readings and warns when fine dust (PM2.5) is likely to pass 100 in the next hour. It catches 95.5% of those hours, with an F1 of 0.940 and a ROC-AUC of 0.974.</p><p>FastAPI, Streamlit, MLflow for tracking experiments, Evidently for spotting drift, Docker.</p><p class="links"><a href="https://github.com/rashid7089/air-quality-mlops">Read the team’s code</a></p></div></details>
+
+      <details><summary><b>JudoCoach AI</b><span>A judo assistant that shows its evidence and asks before it saves.</span><time>2026</time></summary>
+        <div><p>It answers judo questions from a set of trusted documents. If it wants to save something, the save tool stays locked until a person approves. On a 60-question test the right source appeared in the top three 94% of the time, and it respected the approval step 98% of the time.</p><p>LlamaIndex, FastAPI. The project is also called EvidenceOps Agent.</p><p class="links"><a href="https://github.com/M7mdknh/JudoCoach-AI">Read the code</a></p></div></details>
+
+      <details><summary><b>Saudi Pro League chatbot</b><span>Answers football questions, and says so when it doesn’t know.</span><time>2026</time></summary>
+        <div><p>It collects league pages from the web, searches them for each question and answers only from what it finds.</p><p>ChromaDB, bge-small embeddings, OpenAI, Gradio, Playwright.</p><p class="links"><a href="https://github.com/M7mdknh/Football_RAG">Read the code</a></p></div></details>
+
+      <details><summary><b>OptiPath</b><span>Plans routes for power, water and telecom lines together.</span><time>2026</time></summary>
+        <div><p>First place in Challenge 2, Digital Solutions for Unified Infrastructure, at the Sparkon hackathon run by KFUPM’s Electrical Engineering Club. We were a team of four.</p><p>A genetic algorithm tries many layouts for a shared underground duct bank. It scores each one on trenching cost, safety distances and interference between power and telecom, then keeps improving the best.</p></div></details>
+
+      <details><summary><b>Media Club platform</b><span>One bilingual place to run a university media club.</span><time>2026</time></summary>
+        <div><p>A team project with Saud Alhaddad. My contributions include the connection to Notion. The code is private.</p><p>Next.js 15, Supabase.</p></div></details>
+
+      <details><summary><b>LLM object model</b><span>A Python library design for models, prices, tokens and chats.</span><time>2026</time></summary>
+        <div><p>An exercise in object-oriented design: a registry of language models, their pricing, a tokenizer and conversations that keep track of cost.</p><p class="links"><a href="https://github.com/M7mdknh/LLM_OOP_Project">Read the code</a></p></div></details>
+
+      <details><summary><b>Quiz Master</b><span>Teachers write quizzes, students take them on their phones.</span><time>2025</time></summary>
+        <div><p>A team app made with Flutter, with separate teacher and student sides.</p><p class="links"><a href="https://github.com/M7mdknh/Quiz-Master">Read the code</a></p></div></details>
+
+      <details><summary><b>Gun Drill Standard Time Calculator</b><span>Works out how long a deep-hole drilling job should take.</span><time>2025</time></summary>
+        <div><p>A web tool from my Halliburton internship, made with fellow interns Nawaf Alharthi and Mohammed Al Sheqaih. Built with React.</p><p class="links"><a href="https://hall-project.vercel.app">Open the calculator</a> <a href="https://github.com/NawafAlharthi/HallProject">Read the team’s code</a></p></div></details>
+
+      <details><summary><b>Media &amp; Photo Club website</b><span>Events, a magazine and a gallery for the club I later led.</span><time>2025</time></summary>
+        <div><p>In Arabic and English, built with React and Vite.</p><p class="links"><a href="https://github.com/M7mdknh/Media-PhotoClub">Read the code</a></p></div></details>
+
+      <details><summary><b>EazyTrain</b><span>Train booking. I built the side the staff use.</span><time>2025</time></summary>
+        <div><p>A university team project in React. My pages let administrators add and delete trips, manage users and operators, and read reports.</p><p class="links"><a href="https://github.com/M7mdknh/Admin_EazyTrain">Read my admin pages</a> <a href="https://github.com/tahaTaha0275/eazy-train">Read the team’s code</a></p></div></details>
+
+      <details><summary><b>First steps</b><span>Sorting algorithms in Java, and my first portfolio.</span><time>2023</time></summary>
+        <div><p class="links"><a href="https://github.com/M7mdknh/Sorted">Sorted, in Java</a> <a href="https://github.com/M7mdknh/Portfolio">First portfolio, in HTML</a></p></div></details>
+
+      <details><summary><b>PlantBot</b><span>A robot that won a prize at a national science fair.</span><time>2021</time></summary>
+        <div><p>PlantBot took a special prize, sponsored by Zain, at Mawhiba’s Ibdaa fair in August 2021.</p></div></details>
+    </div>
+  </div>
+</section>
+
+<section class="work" id="experience" aria-labelledby="h-exp">
+  <div class="wrap">
+    <h2 id="h-exp">Experience</h2>
+    <ol class="jobs">
+      <li><time>Jan – Jun 2026</time><div><h3>Project Manager, part-time</h3><p class="at">KFUPM Student Affairs, Dhahran</p><p>Managed two university projects, Campus Screens and Meet KFUPMers, from planning to completion.</p></div></li>
+      <li><time>Sep 2025 – Feb 2026</time><div><h3>Consultant</h3><p class="at">180 Degrees Consulting, Dhahran</p><p>Turned market research and data analysis into recommendations for nonprofit clients.</p></div></li>
+      <li><time>Jun – Aug 2025</time><div><h3>Software Engineer Intern</h3><p class="at">Halliburton, Saudi Arabia and Singapore</p><p>Built web tools that automated repetitive factory work, so tasks finished faster with fewer manual errors. I worked with engineering teams in both countries to find what to automate.</p></div></li>
+      <li><time>Mar – Jul 2025</time><div><h3>Student Ambassador</h3><p class="at">Oracle</p></div></li>
+      <li><time>Nov 2024</time><div><h3>Job shadowing</h3><p class="at">Quantum Platform</p><p>Time with the sales, data analysis, marketing and finance teams.</p></div></li>
+    </ol>
+  </div>
+</section>
+
+<section class="lead-sec" id="leadership" aria-labelledby="h-lead">
+  <figure class="wide"><img src="assets/img/gaming.webp" width="1280" height="853" loading="lazy" alt="The Gaming+ team and guests on stage at KFUPM"><figcaption>Gaming+ at KFUPM</figcaption></figure>
+  <div class="wrap">
+    <h2 id="h-lead">Leading teams</h2>
+    <div class="club">
+      <h3>President, KFUPM Media Club</h3>
+      <p class="at">September 2025 to May 2026</p>
+      <p class="lead">Led more than 300 members through a year of 140+ media coverages, 10+ photo booths, eight courses and four competitions.</p>
+    </div>
+    <figure class="ted"><img src="assets/img/tedx.webp" width="680" height="454" loading="lazy" alt="The full TEDxKFUPM team on stage under red lights"><figcaption>TEDxKFUPM, from the club’s gallery</figcaption></figure>
+    <ul class="roles">
+      <li><h3>Partnership Agent, Gaming+</h3><p class="at">June 2025 to February 2026</p><p>Our team secured more than SAR 2 million after contacting over 30 companies. I also spoke in two dialogue sessions.</p></li>
+      <li><h3>Head of Finance, Capture the Flag (CTF)</h3><p class="at">September 2024 to February 2025</p><p>Managed a SAR 250,000 budget and the sponsorships for the competition.</p></li>
+      <li><h3>Finance Lead, KFUPM Computer Club</h3><p class="at">September 2024 to August 2025</p></li>
+      <li><h3>Deputy Head of Marketing, LEAD Leadership Forum</h3><p class="at">January to June 2025</p></li>
+      <li><h3>Operations and logistics, KFUPM Career Fair 2026</h3><p>On the committee for an event with 11,000+ visitors and more than 70 organisations.</p></li>
+      <li><h3>Member, KFUPM Toastmasters</h3><p class="at">September 2024 to August 2025</p></li>
+    </ul>
+  </div>
+</section>
+
+<section class="awards" id="awards" aria-labelledby="h-awards">
+  <div class="wrap">
+    <h2 id="h-awards">Awards and certificates</h2>
+    <ul class="medals">
+      <li class="gold"><b>Gold medal</b><span>World Young Inventors Exhibition at ITEX, Malaysia</span><time>2023</time></li>
+      <li class="gold"><b>Best Invention in Asia</b><span>ITEX, Malaysia</span><time>2023</time></li>
+      <li><b>First place</b><span>Sparkon hackathon, for OptiPath</span><time>2026</time></li>
+      <li class="silver"><b>Silver medal</b><span>KIYO, Korea</span><time>2023</time></li>
+      <li><b>Special prize</b><span>Ibdaa, for PlantBot</span><time>2021</time></li>
+    </ul>
+    <ul class="certs">
+      <li><b>CAPM</b><span>Certified Associate in Project Management, PMI</span><time>May 2024</time></li>
+      <li><b>Foundational Consulting Skills</b><span>Mustashar Accelerator</span><time>Nov 2025</time></li>
+    </ul>
+  </div>
+</section>
+
+<section class="edu" id="education" aria-labelledby="h-edu">
+  <div class="wrap">
+    <h2 id="h-edu">Education</h2>
+    <div class="schools">
+      <div class="main"><h3>B.Sc. in Software Engineering</h3><p class="at">King Fahd University of Petroleum and Minerals (KFUPM)</p><p>August 2021 to May 2026</p></div>
+      <div class="main"><h3>AI Solutions Development Bootcamp</h3><p class="at">Tuwaiq Academy, sponsored by GEOSA</p><p>July to September 2026. Twelve weeks, from clustering and image classification to retrieval and agents.</p></div>
+      <div><h3>Biology Olympiad camp</h3><p class="at">KAUST</p><p>May to September 2019</p></div>
+      <div><h3>Mawhiba programs for gifted students</h3><p class="at">Including biology training in Romania</p><p>July 2018 to September 2019</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="skills" id="skills" aria-labelledby="h-skills">
+  <div class="wrap">
+    <h2 id="h-skills">Skills</h2>
+    <dl>
+      <div><dt>Generative AI</dt><dd>LLMs, retrieval-augmented generation (RAG), AI agents, vector databases, prompt engineering, LangChain, LlamaIndex</dd></div>
+      <div><dt>Machine learning</dt><dd>Deep learning, PyTorch, TensorFlow, scikit-learn, XGBoost, YOLO, Pandas, NumPy, feature engineering, model evaluation, MLflow, Evidently</dd></div>
+      <div><dt>Software engineering</dt><dd>Python, TypeScript, SQL, FastAPI, Django, REST APIs, React, Next.js, Flutter, Three.js, PostgreSQL, pgvector, Prisma, Supabase, Redis, Docker, Git</dd></div>
+      <div><dt>Cloud and delivery</dt><dd>Vercel, Cloudflare, CI/CD with GitHub Actions, cloud computing, automated testing</dd></div>
+      <div><dt>Working with people</dt><dd>Project management, stakeholder management, consulting, public relations, financial management, communication, time management</dd></div>
+      <div><dt>Languages</dt><dd>Arabic and English</dd></div>
+    </dl>
+  </div>
+</section>
+</main>
+
+<footer class="contact" id="contact">
+  <div class="wrap">
+    <h2>Have something to build?</h2>
+    <p class="lead">I’m open to work in AI and software engineering. Write or call, in Arabic or English.</p>
+    <p class="mail"><a href="mailto:M7md.knh@gmail.com">M7md.knh@gmail.com</a></p>
+    <ul>
+      <li><a href="tel:+966592014492">+966 59 201 4492</a></li>
+      <li><a href="https://www.linkedin.com/in/muhammad-alhosainy-981486212/">LinkedIn</a></li>
+      <li><a href="https://github.com/M7mdknh">GitHub</a></li>
+    </ul>
+    <p class="where">Riyadh, Saudi Arabia</p>
+  </div>
+</footer>
+<script src="script.js" defer></script>
+</body>
+</html>
